@@ -1,0 +1,14 @@
+.tools/
+node_modules/
+dist/
+*.zip
+*.log
+*.db
+*.db-wal
+*.db-shm
+.env
+.env.local
+.encryption-key
+*-credentials.json
+nova-api-key
+*.backup-*
